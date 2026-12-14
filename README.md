@@ -27,3 +27,4 @@ My objective is to become an AI Engineer capable of designing and building produ
 ## Contact
 
 - GitHub: My GitHub profile
+> Building my Agentic AI Engineer portfolio.
